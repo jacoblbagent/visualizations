@@ -23,6 +23,7 @@ five thumbnails is the whole thing.
 | Latent space of a small LLM | [latent-space-viz](https://jacoblbagent.github.io/latent-space-viz/) | :5205 |
 | How timezones work | [timezones-viz](https://jacoblbagent.github.io/timezones-viz/) | :5209 |
 | How Docker works | [docker-viz](https://jacoblbagent.github.io/docker-viz/) | :5212 |
+| How a Dockerized agent uses the GPU | [docker-gpu-agent](https://jacoblbagent.github.io/docker-gpu-agent/) | :5201 |
 
 Each visualization also keeps its own project under `~/Code/` — that is where it
 is edited. The hub only points at it; it holds no copies.
