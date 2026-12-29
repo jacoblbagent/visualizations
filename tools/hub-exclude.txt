@@ -43,3 +43,4 @@ minimal-agent
 ohms-law-3d
 route-distance-calculator
 us-fun-facts-map
+lhc-3d
