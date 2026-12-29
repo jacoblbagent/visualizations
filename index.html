@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <title>Visualizations</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<meta name="description" content="Interactive single-file explainers: how the energy value chain fits together, how a VPN works, how a tailnet is wired up, how LLM tool calling loops, what happens between a prompt and a response, the latent space inside a small language model, how timezones work, how Docker works, and how a Dockerized agent app uses the host GPU.">
+<meta name="description" content="Interactive single-file explainers: how the energy value chain fits together, how a VPN works, how a tailnet is wired up, how LLM tool calling loops, what happens between a prompt and a response, the latent space inside a small language model, how timezones work, how Docker works, how a Dockerized agent app uses the host GPU, and how a 56B mixture-of-experts model runs on a 24 GB card.">
 <style>
   @font-face{
     font-family:'Instrument Sans';font-style:normal;font-weight:400 700;font-stretch:100%;
@@ -261,6 +261,20 @@
         <div class="links">
           <a href="http://localhost:5201/"><svg aria-hidden="true"><use href="#i-dev"/></svg>localhost:5201</a>
           <a href="https://github.com/jacoblbagent/docker-gpu-agent"><svg aria-hidden="true"><use href="#i-src"/></svg>Source</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="thumb" href="https://jacoblbagent.github.io/qwen4-24gb/" tabindex="-1" aria-hidden="true">
+        <img src="assets/thumbs/qwen4-24gb.png" alt="" width="1440" height="900" decoding="async">
+      </a>
+      <div class="txt">
+        <h2><a href="https://jacoblbagent.github.io/qwen4-24gb/">How qwen4 runs on a 24 GB card<svg aria-hidden="true"><use href="#i-out"/></svg></a></h2>
+        <p>A 56B mixture-of-experts on a 24 GB card: 4-bit weights, 8 of 256 experts per token, hybrid layers, and a layer-by-layer split between VRAM and RAM. Pick any local Ollama model.</p>
+        <div class="links">
+          <a href="http://localhost:5229/"><svg aria-hidden="true"><use href="#i-dev"/></svg>localhost:5229</a>
+          <a href="https://github.com/jacoblbagent/qwen4-24gb"><svg aria-hidden="true"><use href="#i-src"/></svg>Source</a>
         </div>
       </div>
     </article>

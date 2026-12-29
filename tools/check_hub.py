@@ -127,7 +127,7 @@ def main() -> int:
                 card_ids.add(entry["id"])
                 if not (CODE / entry["id"]).is_dir():
                     problems.append(f"{label}: ~/Code/{entry['id']} is gone")
-                if not (CODE / "hermes-web-ui" / "scripts" / f"start-{entry['id']}.sh").exists():
+                if not (CODE / "hermes-web-ui" / "scripts" / "project-start-scripts" / f"start-{entry['id']}.sh").exists():
                     problems.append(f"{label}: no start-{entry['id']}.sh")
 
         if card["thumb"] is None:
