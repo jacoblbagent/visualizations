@@ -25,6 +25,7 @@ five thumbnails is the whole thing.
 | How Docker works | [docker-viz](https://jacoblbagent.github.io/docker-viz/) | :5212 |
 | How a Dockerized agent uses the GPU | [docker-gpu-agent](https://jacoblbagent.github.io/docker-gpu-agent/) | :5201 |
 | How qwen4 runs on a 24 GB card | [qwen4-24gb](https://jacoblbagent.github.io/qwen4-24gb/) | :5229 |
+| How the system prompt is built | [system-prompt-viz](https://jacoblbagent.github.io/system-prompt-viz/) | :5300 |
 
 Each visualization also keeps its own project under `~/Code/` — that is where it
 is edited. The hub only points at it; it holds no copies.
